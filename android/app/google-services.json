@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "521084667038",
+    "project_id": "melaapp-91f38",
+    "storage_bucket": "melaapp-91f38.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:521084667038:android:3d587369e1ccedd839e78f",
+        "android_client_info": {
+          "package_name": "com.example.mela"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD13L74tCX93rxEefv_aigZJtYPaBVCewE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
