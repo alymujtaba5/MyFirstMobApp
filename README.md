@@ -1,17 +1,13 @@
-# mela
+Project Title: Mela
 
-A new Flutter project.
+Short Description: Mela is a cross-platform event discovery and management app that connects event Organizers and Attendees in real time. Organizers can create and publish events with posters, schedules, cities, categories, and ticket pricing, while Attendees can search, filter, and sort events, check live venue weather, and book tickets.
 
-## Getting Started
+Technologies Used: Flutter, Dart, Firebase Authentication, Cloud Firestore, Open-Meteo API, image_picker, http
 
-This project is a starting point for a Flutter application.
+How to Run the Project:
 
-A few resources to get you started if this is your first Flutter project:
+Open the project folder (mela) in VS Code or Android Studio and run flutter pub get to install dependencies.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Connect a physical Android device (via USB debugging or Android Wireless debugging) or start an Android emulator.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Run flutter run in the terminal to launch the app in debug mode (or flutter build apk --release to generate a standalone release APK).
